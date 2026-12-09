@@ -211,17 +211,6 @@ body {
   margin-top: 0.45rem;
 }
 
-/* The logo's shape, filled with the live text color so it reads on any wall. */
-.masthead .employer {
-  display: block;
-  height: 0.95rem;
-  aspect-ratio: 960 / 291;
-  margin-top: 0.8rem;
-  background-color: var(--ink-soft);
-  -webkit-mask: url("pnc-logo.png") center / contain no-repeat;
-  mask: url("pnc-logo.png") center / contain no-repeat;
-}
-
 .masthead .location {
   font-family: var(--sans);
   font-size: 0.58rem;
@@ -471,7 +460,6 @@ div.painting { cursor: default; }
   .masthead { top: 0.75rem; }
   .masthead .name { font-size: 0.8rem; }
   .masthead .role { margin-top: 0.3rem; }
-  .masthead .employer { margin-top: 0.5rem; height: 0.8rem; }
   .masthead .location { margin-top: 0.35rem; }
   .room { padding-top: 5.75rem; padding-bottom: 5.5rem; gap: 1.25rem; }
   .painting img { max-height: calc(100svh - 20.5rem); }

@@ -149,6 +149,16 @@
     "width": 1500,
     "height": 2000
   },
+  "photos/IMG_3359.jpg": {
+    "date": "2022-11-11T17:32:48",
+    "color": [
+      71,
+      66,
+      38
+    ],
+    "width": 1500,
+    "height": 2000
+  },
   "photos/IMG_3685.jpg": {
     "date": "2025-09-16T13:58:50",
     "color": [
@@ -278,5 +288,15 @@
     ],
     "width": 1500,
     "height": 2000
+  },
+  "photos/dino.jpg": {
+    "date": null,
+    "color": [
+      142,
+      138,
+      126
+    ],
+    "width": 1440,
+    "height": 1800
   }
 }

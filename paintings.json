@@ -17,5 +17,11 @@
     "description": "Written work: “2026 United States Midterms: What to Expect,” PNC Economics Research, November 2026.",
     "linkText": "Read the report",
     "link": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Econ_Research_2026_Midterms.pdf"
+  },
+  {
+    "image": "photos/IMG_3359.jpg",
+    "description": "A website detailing a comprehensive ranking of every Pokemon used in official competitive tournaments.",
+    "linkText": "vgcview",
+    "link": "https://scerva.github.io/VGCView/"
   }
 ]
