@@ -28,7 +28,7 @@
     "image": "photos/IMG_2208.jpg",
     "title": "Cara",
     "color": [84, 58, 96],
-    "description": "Written work: “The Sergio Score: Fluke or Fit?” A composite metric for choosing regression variables. Tested against six standard criteria across 18 PCE components, it picked the best out-of-sample variable 12 times, matching RMSE and beating the rest.",
+    "description": "Written work: “The Sergio Score: Fluke or Fit?” A composite metric for choosing regression variables.",
     "linkText": "Read the paper",
     "link": "papers/the-sergio-score.pdf"
   }
