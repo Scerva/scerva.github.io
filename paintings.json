@@ -19,17 +19,17 @@
     "link": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Econ_Research_2026_Midterms.pdf"
   },
   {
-    "image": "papers/the-sergio-score.jpg",
-    "title": "December 22, 2022",
-    "color": [112, 42, 48],
-    "description": "Written work: “The Sergio Score: Fluke or Fit?” A composite metric for choosing regression variables. Tested against six standard criteria across 18 PCE components, it picked the best out-of-sample variable 12 times, matching RMSE and beating the rest.",
-    "linkText": "Read the paper",
-    "link": "papers/the-sergio-score.pdf"
-  },
-  {
     "image": "photos/DSCN1387.jpg",
     "description": "Every Pokémon used in official competitive play, ranked using 16 years of tournament data. Built with Python and TypeScript.",
     "linkText": "vgcview",
     "link": "https://scerva.github.io/VGCView/"
+  },
+  {
+    "image": "photos/IMG_2208.jpg",
+    "title": "Cara",
+    "color": [84, 58, 96],
+    "description": "Written work: “The Sergio Score: Fluke or Fit?” A composite metric for choosing regression variables. Tested against six standard criteria across 18 PCE components, it picked the best out-of-sample variable 12 times, matching RMSE and beating the rest.",
+    "linkText": "Read the paper",
+    "link": "papers/the-sergio-score.pdf"
   }
 ]
