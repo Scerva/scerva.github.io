@@ -25,9 +25,13 @@
     "link": "https://scerva.github.io/VGCView/"
   },
   {
-    "image": "photos/IMG_2208.jpg",
-    "title": "Cara",
-    "color": [84, 58, 96],
+    "image": "photos/IMG_3647.jpg",
+    "description": "Upload the data Hinge keeps on you and receive thirty metrics and personalized copy on your dating life. Completely private, running entirely in your browser. Built with TypeScript.",
+    "linkText": "enhinged",
+    "link": "https://scerva.github.io/enhinged/"
+  },
+  {
+    "image": "photos/DSCN1146.jpg",
     "description": "Written work: “The Sergio Score: Fluke or Fit?” September 2022. A composite metric for choosing regression variables.",
     "linkText": "Read the paper",
     "link": "papers/the-sergio-score.pdf"
