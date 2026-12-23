@@ -19,6 +19,12 @@
     "link": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Econ_Research_2026_Midterms.pdf"
   },
   {
+    "image": "photos/IMG_3703.jpg",
+    "description": "Households, forecasters or markets: whose inflation expectations move the Fed? An NLP study of three decades of Fed communications. Built with Python.",
+    "linkText": "infl-exp-compare",
+    "link": "https://github.com/scerva/infl-exp-compare"
+  },
+  {
     "image": "photos/DSCN1387.jpg",
     "description": "Every Pokémon used in official competitive play, ranked using 16 years of tournament data. Built with Python and TypeScript.",
     "linkText": "vgcview",
@@ -29,6 +35,12 @@
     "description": "Upload the data Hinge keeps on you and receive thirty metrics and personalized copy on your dating life. Completely private, running entirely in your browser. Built with TypeScript.",
     "linkText": "enhinged",
     "link": "https://scerva.github.io/enhinged/"
+  },
+  {
+    "image": "photos/DSCN1418.jpg",
+    "description": "A macOS menu bar app that makes the green window button maximize windows instead of entering full screen. Built with Swift.",
+    "linkText": "greenerf",
+    "link": "https://github.com/scerva/mac-full-screen-nerf"
   },
   {
     "image": "photos/DSCN1146.jpg",
