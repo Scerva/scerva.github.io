@@ -20,7 +20,7 @@
   },
   {
     "image": "photos/IMG_3703.jpg",
-    "description": "Households, forecasters or markets: whose inflation expectations move the Fed? An NLP study of three decades of Fed communications. Built with Python.",
+    "description": "Fed communications since 1996, scored from hawkish to dovish and tested against every major measure of inflation expectations. Built with Python.",
     "linkText": "infl-exp-compare",
     "link": "https://github.com/scerva/infl-exp-compare"
   },
