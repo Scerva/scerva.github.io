@@ -13,18 +13,6 @@
     "link": "https://github.com/scerva"
   },
   {
-    "image": "photos/IMG_3013.jpg",
-    "description": "Written work: “2026 United States Midterms: What to Expect,” PNC Economics Research, November 2026.",
-    "linkText": "Read the report",
-    "link": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Econ_Research_2026_Midterms.pdf"
-  },
-  {
-    "image": "photos/IMG_3703.jpg",
-    "description": "Fed communications since 1996, scored from hawkish to dovish and tested against every major measure of inflation expectations. Built with Python.",
-    "linkText": "infl-exp-compare",
-    "link": "https://github.com/scerva/infl-exp-compare"
-  },
-  {
     "image": "photos/DSCN1387.jpg",
     "description": "Every Pokémon used in official competitive play, ranked using 16 years of tournament data. Built with Python and TypeScript.",
     "linkText": "vgcview",
