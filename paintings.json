@@ -32,7 +32,7 @@
   },
   {
     "image": "photos/IMG_3835.jpg",
-    "description": "Finds a generic alternative to a skincare product with just a picture of the ingredients. Built with JavaScript.",
+    "description": "Finds a generic alternative to any skincare product with just a picture of the ingredients. Built with JavaScript.",
     "linkText": "genero",
     "link": "https://scerva.github.io/genero/"
   }
