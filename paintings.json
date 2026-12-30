@@ -29,5 +29,11 @@
     "description": "A macOS menu bar app that makes the green window button maximize windows instead of entering full screen. Built with Swift.",
     "linkText": "greenerf",
     "link": "https://github.com/scerva/mac-full-screen-nerf"
+  },
+  {
+    "image": "photos/IMG_3835.jpg",
+    "description": "Finds a generic alternative to a skincare product with just a picture of the ingredients. Built with JavaScript.",
+    "linkText": "genero",
+    "link": "https://scerva.github.io/genero/"
   }
 ]
